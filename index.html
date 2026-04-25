@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raj Kadam | Job Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --text: #e2e8f0;
+      --card: #1e293b;
+      --accent: #6366f1;
+    }
+
+    body.light {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --card: #e2e8f0;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: 0.3s;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px 0;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    h1, h2 {
+      margin-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: var(--accent);
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    .progress {
+      background: #334155;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 8px 0;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: var(--accent);
+      width: 0;
+      transition: width 1s ease-in-out;
+    }
+
+    button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: white;
+      cursor: pointer;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>Raj Kadam</h1>
+      <button onclick="toggleTheme()">Toggle Theme</button>
+    </div>
+
+    <div class="card">
+      <h2>Profile Summary</h2>
+      <p>MSc IT student with strong interest in Web Development, Networking, and Cloud Computing. Passionate about building responsive applications and solving real-world problems using technology.</p>
+    </div>
+
+    <div class="card">
+      <h2>Education</h2>
+      <p><strong>MSc IT</strong> - Pursuing</p>
+      <p><strong>BSc IT</strong> - Completed</p>
+    </div>
+
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Networking</span>
+        <span>Cloud Computing</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Projects</h2>
+      <ul>
+        <li>Portfolio Website with Responsive Design</li>
+        <li>Cloud-based File Storage System</li>
+        <li>Network Simulation using Cisco Packet Tracer</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Skill Proficiency</h2>
+      <p>Web Development</p>
+      <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
+
+      <p>Networking</p>
+      <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
+
+      <p>Cloud Computing</p>
+      <div class="progress"><div class="progress-bar" style="width: 70%"></div></div>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Email: raj@email.com</p>
+      <p>Phone: 9876543210</p>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle("light");
+    }
+  </script>
+</body>
+</html>
